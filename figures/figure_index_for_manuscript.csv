@@ -1,0 +1,9 @@
+figure_file,suggested_caption
+figure_1_synthea_dataset_size.png,"Synthea dataset size by table, showing the observation table as the primary source for laboratory modelling."
+figure_3_synthea_target_lab_coverage.png,Coverage of selected DKA-relevant laboratory tests in Synthea.
+figure_7_synthea_quality_gate_status.png,Output of the laboratory quality gate applied to Synthea laboratory records.
+figure_8_synthea_quality_gate_reasons.png,"Main reasons for laboratory records being accepted, flagged or rejected by the quality gate."
+figure_9_example_glucose_trajectory.png,Example longitudinal glucose trajectory supporting the use of trend and delta features.
+figure_10_mimic_demo_table_size.png,MIMIC-IV demo table size used for schema feasibility testing.
+figure_13_mimic_quality_field_availability.png,Availability of MIMIC-IV demo laboratory quality fields used by the audit layer.
+figure_15_mimic_flag_consistency.png,Reference range and abnormal flag consistency check in the MIMIC-IV demo laboratory data.
